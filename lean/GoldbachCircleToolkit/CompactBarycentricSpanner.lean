@@ -1,13 +1,14 @@
-import Mathlib
-
-/-!
+/-
 # Barycentric spanners of compact real vector sets
+
+Main theorem: `exists_barycentric_spanner_of_isCompact`.
 
 Formalization by REDMAY1968, distributed under Apache-2.0.
 Awerbuch and Kleinberg, Adaptive Routing with End-to-End Feedback, STOC 2004,
 Proposition 2.2. The full-dimensionality hypothesis is given by a nonsingular
 tuple of sample vectors. The argument below also covers dimension zero.
 -/
+import Mathlib
 
 namespace GoldbachCircleToolkit
 
