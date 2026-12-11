@@ -13,6 +13,7 @@
 | [`WINDOWS_WORKFLOW.md`](./WINDOWS_WORKFLOW.md) | Windows + PowerShell 本地工作流：代理 / HTTP2 断流、工作区复用、提交前两道本地检查。 |
 | [`DECENTRALIZED_VERIFICATION_SPEC.md`](./DECENTRALIZED_VERIFICATION_SPEC.md) | 沙箱化分布式增量 Lean 内核验真与透明账本协议（强制离线沙箱、`loadExts := false`、`allowed_signers` 与 STH 一致性证明）。 |
 | [`RANKING_SNAPSHOT.md`](./RANKING_SNAPSHOT.md) | 周期性 S–D 客观引用分级引擎规范（完整定理名+陈述签名比对、防注水多样性与前沿路线豁免）。 |
+| [`DERIVATION_PROBE.md`](./DERIVATION_PROBE.md) | 评审侧推导探针：合并候选表 + 评审者自己的 agent 尝试用主线定理证出 PR 新定理 + 沙箱复核（`scripts/derivation_probe.py`）。 |
 
 ## 2. 工具目录（单一事实源）
 
@@ -35,7 +36,7 @@ Lean 条目另有 `import` / `imports` 字段；把模块路径去掉 `lean/` �
 | [`scripts/tool_catalog.py`](../../scripts/tool_catalog.py) | 查询 `docs/tool_catalog.json`，只读离线。 |
 | [`scripts/plan_fragments.py`](../../scripts/plan_fragments.py) | 从目录的 `imports` 边规划交付片段的导出顺序（依赖在前，共享祖先只出现一次）。 |
 | [`scripts/build-agent-atlas.py`](../../scripts/build-agent-atlas.py) | 联网生成公开题库与讨论索引（`--discussions` 需 `gh`）。 |
-| [`scripts/scan_open_gaps.py`](../../scripts/scan_open_gaps.py) | 扫描本地 checkout 的开放 gap，并计算社区模块传递依赖闭包。 |
+| [`scripts/scan_open_gaps.py`](../../scripts/scan_open_gaps.py) | 列出 catalogue 已登记但本地 checkout 缺失的源文件，并计算社区模块传递依赖闭包（判活请用 desk 的 `catalogue-status` / `tasks`）。 |
 | [`scripts/to_delivery_fragment.py`](../../scripts/to_delivery_fragment.py) | 剥离文件头与 `import GoldbachCircleToolkit.*`，导出可抄录的交付片段。 |
 | [`scripts/assemble_module.py`](../../scripts/assemble_module.py) | 按依赖顺序把多个分层模块合并成严格 LF 单文件。 |
 | [`scripts/build_grh_stub.py`](../../scripts/build_grh_stub.py) | 生成轻量 GRH 本地迭代桩（**只用于本地加速，绝不提交**）。 |
